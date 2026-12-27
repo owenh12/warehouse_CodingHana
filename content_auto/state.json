@@ -1,0 +1,10 @@
+{
+  "stage": 1,
+  "status": "준비 중: 예약 꺼짐, 발행 없음",
+  "schedule_enabled": false,
+  "stage_started_on": null,
+  "day": 0,
+  "extension_used": false,
+  "cumulative_clicks": 0,
+  "updated_on": "2026-12-27"
+}

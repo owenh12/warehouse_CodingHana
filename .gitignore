@@ -16,3 +16,9 @@ __pycache__/
 .ruff_cache/
 build/
 dist/
+
+# 콘텐츠 자동화: 원고와 개인 설정은 공개 저장소에 올리지 않는다
+content_auto/drafts/
+content_auto/private.json
+content_auto/사람 확인/*
+!content_auto/사람 확인/README.md
